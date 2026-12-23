@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:7C3AED&height=200&section=header&text=Abhishek%20Patil&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Frontend%20Developer%20%C2%B7%20React%20%C2%B7%20React%20Native%20%C2%B7%20TypeScript&descSize=16&descAlignY=58" width="100%" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:10B981,100:06B6D4&height=200&section=header&text=Abhishek%20Patil&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Frontend%20Developer%20%C2%B7%20React%20%C2%B7%20React%20Native%20%C2%B7%20TypeScript&descSize=16&descAlignY=58" width="100%" alt="Banner" />
 
 <a href="https://github.com/abhishekpatil10">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7C3AED&center=true&vCenter=true&width=650&lines=Leading+frontend+at+Viral+Fission;Shipping+React+Native+apps+to+App+Store+%26+Google+Play;Building+3D+and+scroll-driven+web+experiences" alt="Typing tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=10B981&center=true&vCenter=true&width=700&lines=Leading+frontend+at+Viral+Fission;Shipping+React+Native+apps+to+App+Store+%26+Google+Play;Building+3D+and+scroll-driven+web+experiences" alt="Typing tagline" />
 </a>
 
 I lead frontend for an influencer marketing platform used by 10,000+ people daily, and I ship React Native apps that are live on the App Store and Google Play.<br/>
@@ -88,12 +88,12 @@ At Viral Fission I lead frontend architecture for a platform backed by APIs hand
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=abhishekpatil10&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true" width="48%" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekpatil10&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" width="48%" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=abhishekpatil10&show_icons=true&title_color=10B981&icon_color=06B6D4&text_color=c9d1d9&bg_color=0d1117&hide_border=true&border_radius=12&count_private=true" width="48%" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekpatil10&layout=compact&title_color=10B981&text_color=c9d1d9&bg_color=0d1117&hide_border=true&border_radius=12" width="48%" alt="Top languages" />
 <br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhishekpatil10&theme=tokyonight&hide_border=true&border_radius=12" width="60%" alt="GitHub streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhishekpatil10&background=0d1117&ring=10B981&fire=06B6D4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=10B981&sideLabels=10B981&dates=9ca3af&hide_border=true&border_radius=12" width="60%" alt="GitHub streak" />
 <br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekpatil10&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekpatil10&bg_color=0d1117&color=10B981&line=06B6D4&point=ffffff&title_color=10B981&hide_border=true&area=true&area_color=10B981" width="100%" alt="Contribution activity graph" />
 
 </div>
 
@@ -103,6 +103,6 @@ At Viral Fission I lead frontend architecture for a platform backed by APIs hand
 
 💬 Have a project or role in mind? [Let's talk](mailto:abhidev1312@gmail.com).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0A66C2&height=100&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:10B981,100:0F766E&height=100&section=footer" width="100%" alt="Footer" />
 
 </div>
