@@ -92,8 +92,6 @@ At Viral Fission I lead frontend architecture for a platform backed by APIs hand
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekpatil10&layout=compact&title_color=10B981&text_color=c9d1d9&bg_color=0d1117&hide_border=true&border_radius=12" width="48%" alt="Top languages" />
 <br/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=abhishekpatil10&background=0d1117&ring=10B981&fire=06B6D4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=10B981&sideLabels=10B981&dates=9ca3af&hide_border=true&border_radius=12" width="60%" alt="GitHub streak" />
-<br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekpatil10&bg_color=0d1117&color=10B981&line=06B6D4&point=ffffff&title_color=10B981&hide_border=true&area=true&area_color=10B981" width="100%" alt="Contribution activity graph" />
 
 </div>
 
